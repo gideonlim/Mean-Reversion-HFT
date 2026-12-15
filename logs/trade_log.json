@@ -32022,5 +32022,51 @@
       }
     ],
     "open_orders": []
+  },
+  {
+    "timestamp": "2026-12-15T07:25:30.785416-05:00",
+    "et_date": "2026-12-15",
+    "label": "pre",
+    "account": {
+      "equity": 53519.12,
+      "cash": 99867.29,
+      "buying_power": 158458.68,
+      "portfolio_value": 53519.12
+    },
+    "positions": [
+      {
+        "symbol": "SPY",
+        "side": "short",
+        "qty": -66,
+        "avg_entry_price": 738.922727,
+        "market_value": -46348.17,
+        "unrealized_pl": 2420.729982,
+        "unrealized_plpc": 0.04964
+      }
+    ],
+    "open_orders": []
+  },
+  {
+    "timestamp": "2026-12-15T07:25:32.462338-05:00",
+    "et_date": "2026-12-15",
+    "label": "post",
+    "account": {
+      "equity": 53519.12,
+      "cash": 99867.29,
+      "buying_power": 158458.68,
+      "portfolio_value": 53519.12
+    },
+    "positions": [
+      {
+        "symbol": "SPY",
+        "side": "short",
+        "qty": -66,
+        "avg_entry_price": 738.922727,
+        "market_value": -46348.17,
+        "unrealized_pl": 2420.729982,
+        "unrealized_plpc": 0.04964
+      }
+    ],
+    "open_orders": []
   }
 ]
