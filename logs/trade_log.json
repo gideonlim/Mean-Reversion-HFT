@@ -33217,5 +33217,28 @@
       }
     ],
     "open_orders": []
+  },
+  {
+    "timestamp": "2026-12-28T18:05:33.154485-05:00",
+    "et_date": "2026-12-28",
+    "label": "market_open",
+    "account": {
+      "equity": 51130.25,
+      "cash": 99867.29,
+      "buying_power": 146036.55,
+      "portfolio_value": 51130.25
+    },
+    "positions": [
+      {
+        "symbol": "SPY",
+        "side": "short",
+        "qty": -66,
+        "avg_entry_price": 738.922727,
+        "market_value": -48737.04,
+        "unrealized_pl": 31.859982,
+        "unrealized_plpc": 0.00065
+      }
+    ],
+    "open_orders": []
   }
 ]
